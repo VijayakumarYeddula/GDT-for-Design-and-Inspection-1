@@ -1,0 +1,12 @@
+{"_note":"Engxtech part family v0.1 (fictional, synthetic). Single source for nominal sizes shared by all GD&T courses. Units mm. Builders must not edit this file; propose changes in their own NOTES.md.",
+ "seed_base":20261208,
+ "bracket":{"plate":[120,80,10],"material":"aluminium 6061-T6 plate","datum_A":"bottom mounting face","datum_B":"long edge","datum_C":"short edge",
+   "mount_holes":{"n":4,"dia":9.0,"dia_tol":[0.0,0.2],"pattern":[100,60],"position_tol_rfs":0.25},
+   "dowel_holes":{"n":2,"dia":8.0,"fit":"H7","limits":[8.000,8.015]},"flatness_A":0.05,"perp_edge_to_A":0.1},
+ "housing":{"block":[100,80,50],"datum_A":"mounting face","bore":{"dia":40.0,"fit":"H7","limits":[40.000,40.025]},
+   "tapped_holes":{"n":4,"thread":"M8x1.25","pcd":70.0},"cover_holes_clearance":{"dia_limits":[9.0,9.2]}},
+ "pin":{"dia":12.0,"fit":"g6","limits":[11.983,11.994],"length":40.0,"mating_bore":{"dia":12.0,"fit":"H7","limits":[12.000,12.018]}},
+ "flange":{"od":100.0,"thickness":12.0,"pilot":{"dia":40.0,"fit":"g6","limits":[39.975,39.991]},
+   "bolt_holes":{"n":4,"pcd":70.0,"dia_limits":[9.0,9.2],"position_tol_mmc":0.2,"fastener":"M8, MMC dia 8.0"}},
+ "shaft":{"journal_dia":20.0,"journal_limits":[19.987,20.000],"length":120.0,"circular_runout_tol":0.03,"total_runout_tol":0.05}
+}
