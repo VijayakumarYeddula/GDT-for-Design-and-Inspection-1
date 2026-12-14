@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "GD&T for Design and Inspection 1: practice files"
+type: dataset
+authors:
+  - family-names: "Yeddula"
+    given-names: "Vijayakumar"
+version: "1.0.0"
+license: CC-BY-4.0
+keywords:
+  - GD&T
+  - geometric dimensioning and tolerancing
+  - engineering drawing
+  - inspection
+  - synthetic data
+abstract: "Synthetic practice data, drawings and learner files for a free video course on geometric dimensioning and tolerancing (metric). All parts and data are fictional."
