@@ -1,0 +1,13 @@
+pin,place,local_dia_mm
+P1,"5 mm from end, 0 deg",11.985
+P1,"20 mm from end, 0 deg",11.988
+P1,"20 mm from end, 90 deg",11.987
+P1,"35 mm from end, 0 deg",11.991
+P2,"5 mm from end, 0 deg",11.980
+P2,"20 mm from end, 0 deg",11.991
+P2,"20 mm from end, 90 deg",11.988
+P2,"35 mm from end, 0 deg",11.987
+P3,"5 mm from end, 0 deg",11.986
+P3,"20 mm from end, 0 deg",11.986
+P3,"20 mm from end, 90 deg",11.992
+P3,"35 mm from end, 0 deg",11.987

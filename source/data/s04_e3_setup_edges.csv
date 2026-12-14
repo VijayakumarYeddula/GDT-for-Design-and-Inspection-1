@@ -1,0 +1,3 @@
+setup,edge_against_fence,edge_touching_stop
+1,long edge,short edge
+2,short edge,long edge

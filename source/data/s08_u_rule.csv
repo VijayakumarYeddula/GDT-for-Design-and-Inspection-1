@@ -1,0 +1,9 @@
+# synthetic, fictional
+key,value
+U,0.005
+U text,assumed measurement uncertainty for this example: ±0.005
+rule,"The band is the result ± U. A band entirely inside the limits passes. A band entirely outside fails. A band that overlaps a limit: cannot decide from this result: remeasure with a suitable method, or use an agreed decision rule."
+note,Uncertainty is not the drawing tolerance.
+position option a,± U on the actual position (the diameter)
+position option b,"± U on each measured coordinate (dx and dy), carried to the actual position as the worst case"
+ruling,seat 16 rules which position option is used (F10-2)

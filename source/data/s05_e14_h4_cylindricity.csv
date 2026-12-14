@@ -1,0 +1,13 @@
+case,section_depth_mm,angle_deg,radial_dev_mm,instrument
+H4,8,0,-0.002,"dial indicator, resolution 0.001"
+H4,8,90,+0.000,"dial indicator, resolution 0.001"
+H4,8,180,-0.003,"dial indicator, resolution 0.001"
+H4,8,270,+0.001,"dial indicator, resolution 0.001"
+H4,25,0,-0.001,"dial indicator, resolution 0.001"
+H4,25,90,-0.001,"dial indicator, resolution 0.001"
+H4,25,180,+0.002,"dial indicator, resolution 0.001"
+H4,25,270,+0.002,"dial indicator, resolution 0.001"
+H4,42,0,+0.003,"dial indicator, resolution 0.001"
+H4,42,90,-0.001,"dial indicator, resolution 0.001"
+H4,42,180,+0.002,"dial indicator, resolution 0.001"
+H4,42,270,+0.002,"dial indicator, resolution 0.001"

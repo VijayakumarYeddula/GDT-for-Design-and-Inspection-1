@@ -1,0 +1,7 @@
+# synthetic, fictional
+item,feature,count,size_limits_mm,datum_feature,control,tolerance_mm,diameter_symbol,datum_refs,basic_dimensions_mm,value_source
+1,bottom mounting face,1,,A,flatness,0.05,no,,,family
+2,long edge,1,,B,perpendicularity,0.1,no,A,,family
+3,short edge,1,,C,perpendicularity,0.1,no,A B,,assumed
+4,mount holes,4,9.000 to 9.200,,position,0.25,yes,A B C,X 10 and 110 from C; Y 10 and 70 from B,family
+5,dowel holes,2,8.000 to 8.015,,position,0.1,yes,A B C,X 30 and 90 from C; Y 40 from B,assumed

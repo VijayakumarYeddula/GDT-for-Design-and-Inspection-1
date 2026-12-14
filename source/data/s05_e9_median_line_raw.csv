@@ -1,0 +1,11 @@
+pin,station_x_mm,centre_y_mm,centre_z_mm,instrument
+M1,0,+0.0018,+0.0030,"measuring machine (centre of each cross-section), resolution 0.0001"
+M1,10,+0.0027,+0.0022,"measuring machine (centre of each cross-section), resolution 0.0001"
+M1,20,+0.0015,+0.0027,"measuring machine (centre of each cross-section), resolution 0.0001"
+M1,30,+0.0017,+0.0039,"measuring machine (centre of each cross-section), resolution 0.0001"
+M1,40,+0.0010,+0.0034,"measuring machine (centre of each cross-section), resolution 0.0001"
+M2,0,+0.0032,-0.0001,"measuring machine (centre of each cross-section), resolution 0.0001"
+M2,10,+0.0027,-0.0004,"measuring machine (centre of each cross-section), resolution 0.0001"
+M2,20,+0.0052,-0.0008,"measuring machine (centre of each cross-section), resolution 0.0001"
+M2,30,+0.0101,-0.0049,"measuring machine (centre of each cross-section), resolution 0.0001"
+M2,40,+0.0044,-0.0005,"measuring machine (centre of each cross-section), resolution 0.0001"

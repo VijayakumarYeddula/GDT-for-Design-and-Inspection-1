@@ -1,0 +1,4 @@
+case,use,item,value_mm,tol_plus_minus_mm
+P4,S02.1A quiz 1,single local size reading,11.990,
+H1,S02.3 quiz 3,mount hole 1 distance from short edge,10,0.2
+H2,S02.3 quiz 3,mount hole 2 distance from short edge,110,0.2

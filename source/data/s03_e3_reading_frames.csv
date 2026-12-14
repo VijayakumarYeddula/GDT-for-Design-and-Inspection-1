@@ -1,0 +1,3 @@
+frame,part,feature,characteristic,family,diameter_symbol,tolerance_mm,modifier,datum_refs,controlled_element,zone_shape,zone_relation,value_source
+11,flange,"4 bolt holes, diameter 9.0 to 9.2",position,location,yes,0.2,MMC,"A, B, C",the axis of each hole,a cylinder of diameter 0.2 mm,"reading only: the modifier is named, its use is taught in course 2","family value; datums assumed (A flange face, B pilot axis, C clocking flat, as S07-E1)"
+12,housing,"bore diameter 40 H7, 40.000 to 40.025",position,location,yes,0.1,LMC,"A, B, C",the axis of the bore,a cylinder of diameter 0.1 mm,"reading only: the modifier is named, its use is taught in course 2","assumed (value and frame; datums A, B, C of the S04 three-planes scheme)"

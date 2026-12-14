@@ -1,0 +1,59 @@
+key,value,unit,source
+bracket_length,120.0,mm,family
+bracket_width,80.0,mm,family
+bracket_thickness,10.0,mm,family
+mount_n,4,count,family
+mount_dia_min,9.0,mm,family
+mount_dia_max,9.2,mm,family
+pattern_x,100.0,mm,family
+pattern_y,60.0,mm,family
+mount_pos_rfs,0.25,mm,family
+dowel_n,2,count,family
+dowel_dia_min,8.0,mm,family
+dowel_dia_max,8.015,mm,family
+flatness_A,0.05,mm,family
+bracket_perp_B,0.1,mm,family
+housing_length,100.0,mm,family
+housing_width,80.0,mm,family
+housing_height,50.0,mm,family
+housing_bore_min,40.0,mm,family
+housing_bore_max,40.025,mm,family
+housing_tapped_n,4,count,family
+housing_pcd,70.0,mm,family
+pin_min,11.983,mm,family
+pin_max,11.994,mm,family
+pin_length,40.0,mm,family
+pinbore_min,12.0,mm,family
+pinbore_max,12.018,mm,family
+pilot_min,39.975,mm,family
+pilot_max,39.991,mm,family
+flange_hole_n,4,count,family
+flange_pcd,70.0,mm,family
+flange_hole_min,9.0,mm,family
+flange_hole_max,9.2,mm,family
+flange_pos_mmc,0.2,mm,family
+shaft_circular_runout,0.03,mm,family
+shaft_total_runout,0.05,mm,family
+general_tol,0.2,mm,"assumed: title-block general tolerance, plus/minus, linear"
+edge_squareness_demo,0.08,mm,assumed: S01 demo: short edge out of square to long edge over the 80 width
+pin_straightness_surface,0.006,mm,assumed: straightness of pin surface line elements
+pin_straightness_dml,0.005,mm,"assumed: straightness of pin derived median line, diameter zone"
+pilot_circularity,0.008,mm,assumed: circularity of flange pilot
+bore_cylindricity,0.01,mm,assumed: cylindricity of housing bore
+housing_top_parallelism,0.08,mm,assumed: parallelism of housing top face to datum A
+bracket_perp_C,0.1,mm,assumed: perpendicularity of bracket short edge to A and B
+housing_angle_basic,30.0,deg,"assumed: basic angle of an assumed angled face on the housing, to datum A"
+housing_angularity,0.1,mm,assumed: angularity of the assumed angled face to datum A
+sine_length,100.0,mm,assumed: sine plate roll centre distance
+flange_pos_rfs,0.2,mm,assumed: flange bolt hole position at RFS (family gives 0.2 at MMC)
+flange_hole_start_angle,0.0,deg,assumed: angle of flange hole 1 from the X axis (clocked by an assumed datum C)
+housing_flatness_A,0.03,mm,assumed: flatness of the housing mounting face (datum feature A)
+housing_bore_perp,0.02,mm,"assumed: perpendicularity of the housing bore axis to A, diameter zone"
+housing_side_perp,0.1,mm,assumed: perpendicularity of the housing side face (datum feature C) to A
+bore_station_1,3.0,mm,assumed: depth of the first bore-centre station from the mounting face
+bore_station_2,47.0,mm,assumed: depth of the second bore-centre station from the mounting face
+coord_tol_demo,0.1,mm,assumed: plus/minus coordinate tolerance used for the conversion demo
+dowel_pos,0.1,mm,assumed: bracket dowel hole position at RFS
+dowel_x1,30.0,mm,assumed: basic X of dowel hole 1 from datum C
+dowel_x2,90.0,mm,assumed: basic X of dowel hole 2 from datum C
+dowel_y,40.0,mm,assumed: basic Y of both dowel holes from datum B

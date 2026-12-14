@@ -1,0 +1,7 @@
+# synthetic, fictional
+key,value,source
+general_tol,0.2,spec.csv (linear)
+angle_tol_deg,0.5,"assumed: S01 sheet note 3, 'ANGLES ±0.5°'"
+dowel callout,Ø8 +0.015/0,"S01 sheet; a fit, exempt from the symmetric rule (PMO)"
+mount hole callout,Ø9.1 ±0.1,S01 sheet; S07-E7
+slot,"the S04-E4 slot (S06-E6, S07-E5, S08-E2) was added for those examples; it is not in the capstone callout set or on the S01 solution sheet",F12-1

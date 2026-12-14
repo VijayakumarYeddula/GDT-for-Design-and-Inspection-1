@@ -1,0 +1,7 @@
+part,angle_deg,radial_dev_mm,instrument
+K3,0,-0.005,"dial indicator on a rotary table, resolution 0.001"
+K3,60,+0.006,"dial indicator on a rotary table, resolution 0.001"
+K3,120,+0.001,"dial indicator on a rotary table, resolution 0.001"
+K3,180,+0.000,"dial indicator on a rotary table, resolution 0.001"
+K3,240,+0.003,"dial indicator on a rotary table, resolution 0.001"
+K3,300,+0.001,"dial indicator on a rotary table, resolution 0.001"

@@ -1,0 +1,9 @@
+# synthetic, fictional
+item,value,unit,tolerance,value_source
+face position,"top edge of the short end face at x = 100 (opposite datum C), full width",,,assumed
+basic angle to datum A,30,deg,basic (angularity frame),assumed (S03 frame 8)
+face length along y (parallel to A),80,mm,±0.2 (general),housing width
+"height of the lower edge from A, on the end face",45,mm,±0.2,assumed
+drop from the top face,5,mm,derived,height - lower edge
+slope length of the face,10,mm,derived,drop / sin(angle)
+run on the top face,8.66,mm,derived,drop / tan(angle)

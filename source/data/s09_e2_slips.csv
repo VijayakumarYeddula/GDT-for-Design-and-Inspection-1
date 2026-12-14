@@ -1,0 +1,12 @@
+# synthetic, fictional
+slip,check,item,field,draft_value,what_the_draft_shows,fix
+1,1,1,feature,top face,Datum A on the top face,"A goes on the bottom face, where the part sits"
+2,2,3,control,,Datum feature C has no frame,"C gets its own control, like B"
+3,3,5,datum_refs,A C B,"The dowel frame reads A, C, B","A, then B, then C: the order of use"
+4,4,5,size_limits_mm,8.015 only,Dowel size with only the upper limit,add the lower limit: limits 8.000 to 8.015
+5,5,4,diameter_symbol,no,The mount hole position frame has no diameter sign,add the sign before the tolerance
+6,6,5,unboxed,Y 40,A dowel basic dimension is not in a box,put it in a box
+7,7,4,count_shown,no,The mount hole callout has no count,add the count
+8,8,1,tolerance_mm,0.25,Datum A flatness equal to the mount hole position value,"the values step up: flatness, then perpendicularity, then position"
+9,9,5,modifier,M,A circled M in the dowel frame,the brief asks for RFS: remove it
+10,10,title block,projection_symbol,no,No projection symbol in the title block,add it

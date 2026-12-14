@@ -1,0 +1,5 @@
+# synthetic, fictional
+part,depth_mm,centre_x_mm,centre_y_mm,source
+V2,3,-0.001,-0.001,S06-E2
+V2,25,0.004,-0.010,"v0.7 option (a), seeded"
+V2,47,0.011,-0.017,S06-E2

@@ -1,0 +1,12 @@
+# synthetic, fictional
+facts_id,card_name,source
+B1,bracket P1,PMO ruling 2
+B2,bracket P2,PMO ruling 2
+S1,bracket R1,content_s06.py (S06-E6 slot parts)
+S2,bracket R2,content_s06.py (S06-E6 slot parts)
+H1,housing H1,content_s06.py
+H2,housing H2,content_s06.py
+V1,housing V1,content_s06.py
+V3,housing V3,content_s06.py
+G1,housing G1,content_s06.py
+G2,housing G2,content_s06.py

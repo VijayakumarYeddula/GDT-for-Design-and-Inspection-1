@@ -1,0 +1,7 @@
+scheme,datum,datum_feature,feature_type,precedence,translations_stopped,rotations_stopped,min_contact_points
+functional,A,mounting face,plane,primary,z,u v,3
+functional,B,bore diameter 40 H7 (axis square to A),cylinder,secondary,x y,,
+functional,C,one side face,plane,tertiary,,w,1
+three planes,A,mounting face,plane,primary,z,u v,3
+three planes,B,long side face,plane,secondary,y,w,2
+three planes,C,short side face,plane,tertiary,x,,1

@@ -1,0 +1,17 @@
+item,value,unit
+plate length,120.0,mm
+plate width,80.0,mm
+plate thickness,10.0,mm
+material,aluminium 6061-T6 plate,
+general tolerance (plus/minus),0.2,mm
+mount holes: count,4,
+mount holes: smallest diameter,9.0,mm
+mount holes: largest diameter,9.2,mm
+mount hole pattern: spacing along length,100.0,mm
+mount hole pattern: spacing along width,60.0,mm
+dowel holes: count,2,
+dowel holes: smallest diameter,8.000,mm
+dowel holes: largest diameter,8.015,mm
+datum feature A,bottom mounting face,
+datum feature B,long edge,
+datum feature C,short edge,

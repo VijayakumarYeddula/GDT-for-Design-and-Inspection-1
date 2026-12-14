@@ -1,0 +1,13 @@
+characteristic,group,taught_in,status
+straightness,form,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+flatness,form,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+circularity,form,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+cylindricity,form,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+profile of a line,profile,course 2,VERIFIED (secondary-source checked; 2018 edition not read)
+profile of a surface,profile,course 2,VERIFIED (secondary-source checked; 2018 edition not read)
+angularity,orientation,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+perpendicularity,orientation,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+parallelism,orientation,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+position,location,course 1,VERIFIED (secondary-source checked; 2018 edition not read)
+circular runout,runout,course 2,VERIFIED (secondary-source checked; 2018 edition not read)
+total runout,runout,course 2,VERIFIED (secondary-source checked; 2018 edition not read)

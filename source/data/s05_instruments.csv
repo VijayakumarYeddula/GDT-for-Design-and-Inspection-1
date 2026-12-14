@@ -1,0 +1,6 @@
+data_file,instrument,resolution_mm
+s05_e1_flatness.csv,dial indicator,0.001
+s05_e2_straightness_surface.csv,dial indicator,0.001
+s05_e3_straightness_median_line.csv,measuring machine (centre of each cross-section),0.0001
+s05_e4_circularity.csv,dial indicator on a rotary table,0.001
+s05_e5_cylindricity.csv,dial indicator,0.001

@@ -1,0 +1,7 @@
+line_element,station_x_mm,reading_mm,instrument
+180 deg,5,+0.005,"dial indicator, resolution 0.001"
+180 deg,11,+0.004,"dial indicator, resolution 0.001"
+180 deg,17,+0.001,"dial indicator, resolution 0.001"
+180 deg,23,-0.002,"dial indicator, resolution 0.001"
+180 deg,29,-0.001,"dial indicator, resolution 0.001"
+180 deg,35,-0.005,"dial indicator, resolution 0.001"

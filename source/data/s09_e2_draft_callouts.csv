@@ -1,0 +1,7 @@
+# synthetic, fictional
+item,feature,count,count_shown,size_limits_mm,datum_feature,control,tolerance_mm,diameter_symbol,modifier,datum_refs,basic_dimensions_mm,unboxed,slip
+1,top face,1,yes,,A,flatness,0.25,no,none,,,,"1, 8"
+2,long edge,1,yes,,B,perpendicularity,0.1,no,none,A,,,
+3,short edge,1,yes,,C,,,no,none,,,,2
+4,mount holes,4,no,9.000 to 9.200,,position,0.25,no,none,A B C,X 10 and 110 from C; Y 10 and 70 from B,,"5, 7"
+5,dowel holes,2,yes,8.015 only,,position,0.1,yes,M,A C B,X 30 and 90 from C; Y 40 from B,Y 40,"3, 4, 6, 9"

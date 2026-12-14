@@ -1,0 +1,7 @@
+case,point,x_mm,y_mm,reading_mm,instrument
+H1,1,10,10,+0.000,"dial indicator, resolution 0.001"
+H1,2,110,10,-0.012,"dial indicator, resolution 0.001"
+H1,3,110,70,-0.014,"dial indicator, resolution 0.001"
+H1,4,10,70,-0.031,"dial indicator, resolution 0.001"
+H1,5,60,40,-0.008,"dial indicator, resolution 0.001"
+H1,6,60,10,-0.034,"dial indicator, resolution 0.001"

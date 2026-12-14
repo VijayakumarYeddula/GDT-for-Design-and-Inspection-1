@@ -1,0 +1,8 @@
+# synthetic, fictional
+# source: review/position_zone_acceptance_sim_v1.csv, run_jjzp5h9hxhr7c2d76ec96pnnd8 (C1 audit); 1,000,000 centred centres per spread; seed not recorded in the file
+sigma,square_accept,round_accept,rescued,lost,gain_pct_points,rel_gain_pct
+0.03,0.9983,1.0,0.0017,0.0,0.1702,0.1705
+0.04,0.9753,0.9981,0.0228,0.0,2.2776,2.3353
+0.05,0.9114,0.9816,0.0701,0.0,7.0146,7.6965
+0.06,0.8181,0.9375,0.1194,0.0,11.9403,14.5952
+0.08,0.6219,0.7902,0.1683,0.0,16.8295,27.0618

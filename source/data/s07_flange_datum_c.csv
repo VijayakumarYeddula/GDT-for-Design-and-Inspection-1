@@ -1,0 +1,8 @@
+# synthetic, fictional
+item,value,unit,tolerance,value_source
+datum feature C,"flat on the rim, square to the face (A), normal pointing to -y",,,assumed
+distance from the flange axis (B) to the flat,47,mm,±0.2,assumed
+flat width (chord),34.12,mm,derived,2 x sqrt(r^2 - d^2)
+flange outside diameter,100,mm,±0.2,family
+hole 1 angle from the x axis (C clocks it),0,deg,basic,assumed (S07-E1)
+position tolerance at RFS (key flange_pos_rfs),0.2,mm,frame value,"assumed, used at RFS"

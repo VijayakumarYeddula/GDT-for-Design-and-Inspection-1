@@ -1,0 +1,7 @@
+part,point,x_mm,y_mm,reading_mm,instrument
+F3,1,10,10,+0.000,"dial indicator, resolution 0.001"
+F3,2,110,10,-0.026,"dial indicator, resolution 0.001"
+F3,3,110,70,-0.038,"dial indicator, resolution 0.001"
+F3,4,10,70,-0.032,"dial indicator, resolution 0.001"
+F3,5,60,40,-0.020,"dial indicator, resolution 0.001"
+F3,6,60,10,-0.036,"dial indicator, resolution 0.001"

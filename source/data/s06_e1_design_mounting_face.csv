@@ -1,0 +1,6 @@
+# synthetic, fictional
+item,feature,datum_feature,control,tolerance_mm,diameter_symbol,datum_refs,controlled_element,reason
+1,mounting face,A,flatness,0.03,no,,surface,"the housing sits on this face; it must seat without rocking, so it is made the primary datum feature and kept flat"
+2,side face,C,perpendicularity,0.1,no,A,surface,"clocks the housing; it only has to stop the turn, so a loose value is enough"
+3,top face,,parallelism,0.08,no,A,surface,"the flange face seats here; it must not tilt the flange, and the height size alone allows more tilt"
+4,bore diameter 40 H7,B,perpendicularity,0.02,yes,A,axis,the flange pilot runs in the bore; its axis must be square to the machine face

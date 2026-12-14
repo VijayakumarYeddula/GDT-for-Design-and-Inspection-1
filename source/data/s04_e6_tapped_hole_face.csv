@@ -1,0 +1,2 @@
+part,holes,thread,pcd_mm,face,pcd_centre,value_source
+housing,4,M8x1.25,70,top face (opposite mounting face A),bore axis,"family count, thread and PCD; face and centre assumed (the flange bolts on here)"

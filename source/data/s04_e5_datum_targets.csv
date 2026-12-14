@@ -1,0 +1,7 @@
+target,datum,face,kind,basic_1_axis,basic_1_mm,basic_2_axis,basic_2_mm,value_source
+A1,A,bottom face (z = 0),point,x,15,y,15,assumed (housing as cast)
+A2,A,bottom face (z = 0),point,x,85,y,15,assumed (housing as cast)
+A3,A,bottom face (z = 0),point,x,50,y,65,assumed (housing as cast)
+B1,B,long side (y = 0),point,x,20,z,25,assumed (housing as cast)
+B2,B,long side (y = 0),point,x,80,z,25,assumed (housing as cast)
+C1,C,short side (x = 0),point,y,20,z,25,assumed (housing as cast)

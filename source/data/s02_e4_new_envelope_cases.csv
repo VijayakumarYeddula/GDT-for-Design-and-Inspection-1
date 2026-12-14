@@ -1,0 +1,5 @@
+case,kind,use,min_local_dia_mm,max_local_dia_mm,bend_dia_mm
+Q5,pin,S02.4 worked C (grey zone),11.986,11.990,0.006
+Q6,pin,S02.2A faded practice (safe bend),11.986,11.989,0.002
+R5,bore,S02.2B quiz 3,12.007,12.011,0.003
+F1,pilot,"S02.4 quiz 3 (transfer, grey zone)",39.984,39.989,0.004

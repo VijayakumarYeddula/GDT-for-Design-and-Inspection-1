@@ -1,0 +1,20 @@
+# synthetic, fictional
+example,face,point,u_mm,v_mm
+S06-E3,"housing top face (x, y)",1,10,10
+S06-E3,"housing top face (x, y)",2,90,10
+S06-E3,"housing top face (x, y)",3,90,70
+S06-E3,"housing top face (x, y)",4,10,70
+S06-E3,"housing top face (x, y)",5,50,40
+S06-E3,"housing top face (x, y)",6,50,10
+S06-E4,"bracket long edge (x along the edge, z up from A)",1,10,3
+S06-E4,"bracket long edge (x along the edge, z up from A)",2,110,3
+S06-E4,"bracket long edge (x along the edge, z up from A)",3,110,7
+S06-E4,"bracket long edge (x along the edge, z up from A)",4,10,7
+S06-E4,"bracket long edge (x along the edge, z up from A)",5,60,5
+S06-E4,"bracket long edge (x along the edge, z up from A)",6,60,3
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",1,10,2
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",2,70,2
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",3,70,8
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",4,10,8
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",5,40,5
+S06-E5,"housing angled face (u along the face parallel to A, v up the slope)",6,40,2

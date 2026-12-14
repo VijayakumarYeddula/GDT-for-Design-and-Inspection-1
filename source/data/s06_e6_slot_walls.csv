@@ -1,0 +1,10 @@
+# synthetic, fictional
+part,wall,y_mm,z_mm,x_mm
+S1,left,7.5,2,53.995
+S1,right,7.5,2,66.011
+S1,left,7.5,8,54.010
+S1,right,7.5,8,66.019
+S2,left,7.5,2,53.999
+S2,right,7.5,2,66.009
+S2,left,7.5,8,54.041
+S2,right,7.5,8,66.064

@@ -1,0 +1,13 @@
+line,feature,characteristic,datum_refs,specified_mm,lower_limit_mm,upper_limit_mm,geo_tol_mm,measured_mm,dev_x_mm,dev_y_mm
+1,"datum feature A, bottom face",flatness,,,,,0.05,0.036,,
+2,"datum feature B, long edge",perpendicularity,A,,,,0.1,0.104,,
+3,mount hole 1,diameter,,9.100,9.000,9.200,,9.004,,
+4,mount hole 2,diameter,,9.100,9.000,9.200,,9.119,,
+5,mount hole 3,diameter,,9.100,9.000,9.200,,9.203,,
+6,mount hole 4,diameter,,9.100,9.000,9.200,,9.057,,
+7,mount hole 1,position (RFS),A B C,,,,0.25,,-0.020,-0.120
+8,mount hole 2,position (RFS),A B C,,,,0.25,,+0.070,-0.050
+9,mount hole 3,position (RFS),A B C,,,,0.25,,-0.040,-0.060
+10,mount hole 4,position (RFS),A B C,,,,0.25,,-0.100,+0.100
+11,dowel hole 1,diameter,,8.000,8.000,8.015,,8.004,,
+12,dowel hole 2,diameter,,8.000,8.000,8.015,,8.017,,
