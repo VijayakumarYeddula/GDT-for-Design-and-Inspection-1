@@ -35,8 +35,19 @@ The last line printed is the selfcheck line. A fresh run gives the same files, b
 - The symbol kit ("Symbols drawn by us; free to use for learning") is also under CC BY 4.0.
 - Fonts: the FreeCAD pages use osifont (GPL with font exception, drawn as outlines in the PDF); the other PDFs use DejaVu Sans (Bitstream Vera licence). No font files are included.
 
-## Notices
+## Legal notices
 
+Copyright (c) 2026 Vijayakumar Yeddula. Course materials are under CC BY 4.0 (`LICENSE`); scripts are under MIT (`LICENSE-MIT`). If this README and a licence file differ, the licence file governs.
 
 Independent course. Not affiliated with, sponsored or endorsed by ASME. ASME and Y14.5 are referenced only to identify the standard.
 For learning only. Examples are fictional. Always follow the standard edition and company practice named on your drawing. Provided without warranty.
+
+- **Academic lessons only.** These files are teaching examples for learning GD&T. They are not designs, drawings or inspection plans for any real product, and must not be used as one.
+- **No liability.** The author accepts no liability of any kind for any use of these files. All files are provided "as is", with no warranty. To the extent the law allows, the author is not liable for any loss or damage that comes from using them. The full terms are in Section 5 of `LICENSE` and in `LICENSE-MIT`.
+- **Not professional advice.** Nothing here is engineering, inspection or legal advice for a real part. A real drawing must be checked by a qualified person against the standard edition and company practice named on it. Errors may remain.
+- **Fictional parts, synthetic data.** Engxtech and its parts are fictional. Any likeness to a real company, part or drawing is not intended.
+- **Own work.** The author made these files himself. They use no drawings, part numbers, data or views of any employer or client, and they do not speak for any employer.
+- **Names and marks.** ASME, FreeCAD, Python and other names are marks of their owners. They are used here only to identify the standard or the tool.
+- **Other licences.** Nothing here licenses the standard. The FreeCAD and Python programs and the font files are not included, and they keep their own licences.
+- **No personal data.** The repository holds no personal data about learners, and the files collect none. Issues are public; do not post personal or confidential information.
+- **Corrections and removal requests.** If you find an error, or believe something here uses your rights without permission, open an issue on this repository. The author may review it and may correct or remove material at his discretion. No response time is promised.
