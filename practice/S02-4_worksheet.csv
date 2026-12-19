@@ -1,0 +1,14 @@
+# synthetic, fictional. GD&T for Design and Inspection 1, S02.4. Fill in the answer column: pass, fail, size pass only or cannot decide.
+case,spoken,limits_mm,smallest_mm,largest_mm,bend_mm,answer
+Pin 1,pin one,11.983 / 11.994,11.985,11.991,no form data,
+Pin 2,pin two,11.983 / 11.994,11.980,11.991,no form data,
+Pin 3,pin three,11.983 / 11.994,11.986,11.992,no form data,
+Pin 4,pin four,11.983 / 11.994,11.985,11.987,0.004,
+Pin 5,pin five,11.983 / 11.994,11.986,11.988,0.003,
+Pin 6,pin six,11.983 / 11.994,11.990,11.991,0.007,
+Pin 7,pin seven,11.983 / 11.994,11.987,11.990,0.002,
+Pin 8,pin eight,11.983 / 11.994,11.986,11.990,0.006,
+Bore 1,bore one,12.000 / 12.018,12.012,12.021,0.001,
+Bore 2,bore two,12.000 / 12.018,12.006,12.010,0.002,
+Bore 3,bore three,12.000 / 12.018,12.004,12.009,0.002,
+Bore 4,bore four,12.000 / 12.018,12.003,12.004,0.007,
