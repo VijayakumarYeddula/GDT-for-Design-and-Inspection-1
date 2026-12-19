@@ -11,6 +11,8 @@ All parts, drawings and data belong to Engxtech, a fictional company. All number
 | Folder | What it holds |
 |---|---|
 | `learner_files/` | Section 9 capstone files: the start drawing (PDF and FreeCAD file), the symbol kit (PDF and SVG files), a how-to page, the worksheet and the solution. See `learner_files/README.txt`. |
+| `practice/` | Worksheets for the seven hands-on lessons (S02.4, S03.4, S04.6, S05.6, S06.4, S07.6, S08.4) as one PDF, and the S02.4 cases as a spreadsheet (`S02-4_worksheet.csv`). See `practice/README.txt`. |
+| `practice_answers/` | The same worksheet pages with the answers. Try the worksheet first. |
 | `source/data/` | The 66 synthetic data files (CSV) behind every example in the course, one or more per section (`s01_...` to `s09_...`). |
 | `source/` | The scripts that make the data and the example sheet: `gen_examples.py`, `make_facts.py`, `form_fit.py`, plus `Facts_GDT1.md` (every number used on screen) and `EXAMPLES.md`. |
 | `shared/family.json` | The part family the data are built from (bracket, housing, flange). |
