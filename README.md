@@ -29,6 +29,12 @@ python3 make_facts.py
 
 The last line printed is the selfcheck line. A fresh run gives the same files, byte for byte.
 
+## Go further
+
+To see how equipment requirements can be traced through to GD&T callouts, try the free
+[VoR-QFD-Taguchi-GD&T Toolkit](https://github.com/VijayakumarYeddula/VOR-QFD-TAGUCHI-GDT-TOOLKIT).
+It is a separate Python project that runs on simulated data.
+
 ## Licences
 
 - Course materials, drawings, data and documents: Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`.
